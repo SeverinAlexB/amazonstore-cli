@@ -1,0 +1,31 @@
+[package]
+name = "amazonstore-cli"
+version = "0.1.0"
+edition = "2024"
+description = "Search Amazon.de products and prices from the command line"
+license = "MIT"
+
+[[bin]]
+name = "amazonstore-cli"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+rquest = { version = "5", features = ["json"] }
+rquest-util = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+dirs = "6"
+sha2 = "0.10"
+hex = "0.4"
+toml = "0.8"
+ctrlc = { version = "3", features = ["termination"] }
+chrono = "0.4"
+regex = "1"
+fs2 = "0.4"
+scraper = "0.22"

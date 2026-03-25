@@ -1,0 +1,21 @@
+{
+  "name": "amazonstore-cli-skills",
+  "owner": {
+    "name": "SeverinAlexB"
+  },
+  "metadata": {
+    "description": "Skills for searching Amazon.de products and prices",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "amazon-agent",
+      "description": "Use amazonstore-cli to search products, view details, and compare prices on Amazon.de",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/amazon-agent"
+      ]
+    }
+  ]
+}
